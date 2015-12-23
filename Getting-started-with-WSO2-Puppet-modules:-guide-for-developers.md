@@ -1,5 +1,12 @@
 This guide will help you to create a new puppet module for a product.
 
+Puppet module should have following sections.
+
+- Puppet module template
+- Sample hiera data files
+
+### Puppet module template
+
 - Use the same structure used in other puppet modules. (eg: wso2am)
 
 - Following are the directories in a puppet module
@@ -10,8 +17,7 @@ This guide will help you to create a new puppet module for a product.
  
    - templates : Contains the puppet template for the product. Template should have only the puppet variables and it should not have any hiera lookups within the template.
 
-
-
+### Sample hiera data files
 
 
 
