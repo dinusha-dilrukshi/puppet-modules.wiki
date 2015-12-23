@@ -25,6 +25,5 @@ Follow below steps to setup the development environment for implementing new Pup
 - You can use following commands to spin VMs.
 
  - vagrant up : Will spin all the servers mentioned in the config.yaml (enabled flag should be true or not present)
- - vagrant up hostname : Will spin a server which has the mentioned hostname
-   eg: vagrant up dev-sandbox-apim.local.dev.wso2.org
+ - vagrant up <hostname> : Will spin a server which has the mentioned hostname eg: vagrant up dev-sandbox-apim.local.dev.wso2.org
 
