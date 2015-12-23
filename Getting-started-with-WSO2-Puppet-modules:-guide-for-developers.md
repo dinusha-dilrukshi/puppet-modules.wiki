@@ -19,7 +19,13 @@ Puppet module should have following sections.
 
 ### Sample hiera data files
 
+   - Based on the product profiles, hiera data files should be created
+   - Use wso2 as the namespace when defining keys in the hiera data files
+   - Make sure you have following values in the hiera data files.
 
-
+      - wso2::template_list : All the templates should be listed down here
+      - wso2::service_name : Service name of the product
+      - wso2::service_template : Service template which is used to create a service for the product
+      - wso2::file_list : Any file that needs to be copied should be listed down here
 
 
