@@ -6,13 +6,13 @@ Follow below steps to setup the development environment for implementing new Pup
 
 ## Puppet Dev Vagrant Setup
 
-config.yaml.sample contains all the required information for the Dev environment.
+- config.yaml.sample contains all the required information for the Dev environment.
 
  - servers section list down the puppet module that needs to be tested.
  - you can add more servers with the same structure
  - make it to false in **enabled** section if you do not want to spin a VM for that particular server.
 
-Provide the file paths for the following based on your environment.
+- Provide the file paths for the following based on your environment.
 
  - hiera_path
  - manifests_path
@@ -20,9 +20,9 @@ Provide the file paths for the following based on your environment.
  - hiera_config_path
  - working_directory
 
-Rename config.yaml.sample to config.yaml.
+- Rename config.yaml.sample to config.yaml.
 
-You can use following commands to spin VMs.
+- You can use following commands to spin VMs.
 
  - vagrant up : Will spin all the servers mentioned in the config.yaml (enabled flag should be true or not present)
  - vagrant up hostname : Will spin a server which has the mentioned hostname
