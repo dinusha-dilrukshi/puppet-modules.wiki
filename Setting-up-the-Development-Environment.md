@@ -2,4 +2,5 @@ Follow below steps to setup the development environment for implementing new Pup
 
 - Install VirtualBox
 - Install Vagrant
-- Download Puppet Dev Vagrant setup
+- Clone Puppet Dev Vagrant setup - https://github.com/ravihansa3000/Puppet-Vagrant-Hiera
+
