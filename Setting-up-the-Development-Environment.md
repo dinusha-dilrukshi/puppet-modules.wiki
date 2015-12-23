@@ -22,7 +22,7 @@ Follow below steps to setup the development environment for implementing new Pup
 
 - Rename config.yaml.sample to config.yaml.
 
-- You can use following commands to spin VMs.
+- You can use the following commands to spin VMs.
 
  - vagrant up : Will spin all the servers mentioned in the config.yaml (enabled flag should be true or not present)
  - vagrant up <hostname> : Will spin a server which has the mentioned hostname 
