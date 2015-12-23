@@ -4,7 +4,7 @@ Follow below steps to setup the development environment for implementing new Pup
 - Install Vagrant
 - Clone Puppet Dev Vagrant setup - https://github.com/ravihansa3000/Puppet-Vagrant-Hiera
 
-### ## Puppet Dev Vagrant Setup
+### Puppet Dev Vagrant Setup
 
 - config.yaml.sample contains all the required information for the Dev environment.
 
