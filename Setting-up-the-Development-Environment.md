@@ -27,4 +27,9 @@ Follow below steps to setup the development environment for implementing new Pup
  - vagrant up : Will spin all the servers mentioned in the config.yaml (enabled flag should be true or not present)
  - vagrant up hostname : Will spin a server which has the mentioned hostname (eg : vagrant up dev-sandbox-apim.local.dev.wso2.org)
 
+### Note
 
+1. If you are running wso2am puppet module, wso2am-1.9.1.zip product zip file should be placed under files directory in wso2am puppet module.
+2. Jdk tar file should be placed under files directory in wso2base puppet module.
+3. If you don't have any files in the /etc/puppet/files directory, you can comment following line in Vagrant file.
+server_config.vm.synced_folder("/etc/puppet/files", "/puppet-files")
