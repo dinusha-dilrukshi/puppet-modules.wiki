@@ -116,8 +116,14 @@ First we will install puppet master and puppet agent. Then we will configure bot
        ```  
 8. *Prepare hieradata*  
    i. Copy ```../puppet-modules/hiera.yaml``` to ```/etc/puppet```  
-   ii. Copy ```../puppet-modules/hieradata``` folder to ```/etc/puppet/```  
-   iii. Rename ```/etc/puppet/hieradata/dev -> /etc/puppet/hieradata/production```  
+   ii. Edit ```hiera.yaml``` file yaml data directory location as follows.
+
+       ```
+       :yaml:
+           :datadir: "/etc/puppet/hieradata/%{::environment}"
+       ```
+   iii. Copy ```../puppet-modules/hieradata``` folder to ```/etc/puppet/```  
+   iv. Rename ```/etc/puppet/hieradata/dev -> /etc/puppet/hieradata/production```  
   
 9. *Prepare ```site.pp``` manifest*  
    i. Copy ```../puppet-modules/manifests/site.pp``` to ```/etc/puppet/environments/production/manifests/```  
