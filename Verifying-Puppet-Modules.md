@@ -12,9 +12,7 @@ The necessary packs should then be copied in to `PUPPET_HOME`.
 wget https://github.com/wso2/puppet-modules/releases/download/v1.1.0/wso2-puppet-modules-1.1.0.zip
 # PUPPET_HOME=/etc/puppet
 unzip wso2-puppet-modules-1.1.0.zip -o /etc/puppet
-cd modules
-# do any modifications to Puppet modules
-# Readme 
+# do any modifications to Puppet modules, Readme can be found in /etc/puppet/modules/<module-name>
 # copy packs, ex: for WSO2 ESB
 cd /etc/puppet
 cp <PACKS_PATH>/wso2esb-4.9.0.zip modules/wso2esb/files
