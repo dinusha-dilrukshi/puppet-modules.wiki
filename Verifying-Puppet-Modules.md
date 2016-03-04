@@ -5,7 +5,9 @@ Verifying the basic functionality of a Puppet Module involves three steps.
 3. Running verification
 
 ## Setting up PUPPET_HOME
-After the modifications to the Puppet modules and Hieradata are done, the resulting distribution from the build (`mvn clean install`) should be extracted to chosen folder(`PUPPET_HOME`). The necessary packs should then be copied in to `PUPPET_HOME`.
+Download puppet modules distribution from [here](https://github.com/wso2/puppet-modules/releases/download/v1.1.0/wso2-puppet-modules-1.1.0.zip) to a chosen folder(`PUPPET_HOME`).
+Do any modifications to the Puppet modules and Hieradata according to the module specific README. 
+The necessary packs should then be copied in to `PUPPET_HOME`.
 ```bash
 git clone https://github.com/wso2/puppet-modules.git
 cd puppet-modules
