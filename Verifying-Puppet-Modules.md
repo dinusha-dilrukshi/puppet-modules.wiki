@@ -1,4 +1,4 @@
-Verifying the basic functionality of a Puppet Module involves XX steps.
+Verifying the basic functionality of a Puppet Module involves three steps.
 
 1. Setting up `PUPPET_HOME`
 2. Setting up Dev environment
