@@ -5,16 +5,16 @@ Verifying the basic functionality of a Puppet Module involves three steps.
 3. Running verification
 
 ## Setting up PUPPET_HOME
-Download puppet modules distribution from [here](https://github.com/wso2/puppet-modules/releases/download/v1.1.0/wso2-puppet-modules-1.1.0.zip) to a chosen folder(`PUPPET_HOME`).
+Download puppet modules distribution from [here](https://github.com/wso2/puppet-modules/releases/download/v1.1.0/wso2-puppet-modules-1.1.0.zip) and extract to a chosen folder(`PUPPET_HOME`).
 Do any modifications to the Puppet modules and Hieradata according to the module specific README. 
 The necessary packs should then be copied in to `PUPPET_HOME`.
 ```bash
-git clone https://github.com/wso2/puppet-modules.git
+wget https://github.com/wso2/puppet-modules/releases/download/v1.1.0/wso2-puppet-modules-1.1.0.zip
+# PUPPET_HOME=/etc/puppet
+unzip target/wso2-puppet-modules-1.1.0.zip -o /etc/puppet
 cd puppet-modules
 # do any modifications to Puppet modules
-mvn clean install
-# PUPPET_HOME=/etc/puppet
-unzip target/wso2-puppet-modules-1.1.0-SNAPSHOT.zip -o /etc/puppet 
+
 # copy packs, ex: for WSO2 ESB
 cd /etc/puppet
 cp <PACKS_PATH>/wso2esb-4.9.0.zip modules/wso2esb/files
