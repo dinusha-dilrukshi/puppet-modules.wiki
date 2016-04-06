@@ -12,18 +12,20 @@ vm_type=openstack
 
 
 [2] setup.sh
+
+
 `#!/bin/bash`
-`echo "#####################################################"`
-`echo "                   Starting cleanup "`
-`echo "#####################################################"`
-`ps aux | grep -i wso2 | awk {'print $2'} | xargs kill -9`
+echo "#####################################################"
+echo "                   Starting cleanup "
+echo "#####################################################"
+ps aux | grep -i wso2 | awk {'print $2'} | xargs kill -9
 `#rm -rf /mnt/*`
-`sed -i '/environment/d' /etc/puppet/puppet.conf`
-`echo "#####################################################"`
-`echo "               Setting up environment "`
-`echo "#####################################################"`
-`rm -f /etc/facter/facts.d/deployment_pattern.txt`
-`mkdir -p /etc/facter/facts.d`
+sed -i '/environment/d' /etc/puppet/puppet.conf
+echo "#####################################################"
+echo "               Setting up environment "
+echo "#####################################################"
+rm -f /etc/facter/facts.d/deployment_pattern.txt
+mkdir -p /etc/facter/facts.d
 
 while read -r line; do declare  $line; done < "$1"
 
