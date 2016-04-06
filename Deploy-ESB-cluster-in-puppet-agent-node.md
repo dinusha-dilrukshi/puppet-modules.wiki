@@ -13,7 +13,7 @@ vm_type=openstack
 
 [2] setup.sh
 
-"#!/bin/bash"
+#!/bin/bash
 echo "#####################################################"
 echo "                   Starting cleanup "
 echo "#####################################################"
