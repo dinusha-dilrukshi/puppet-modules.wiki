@@ -12,7 +12,7 @@ vm_type=openstack
 
 
 [2] setup.sh
-`#!/bin/bash`
+`#!/bin/bash
 echo "#####################################################"
 echo "                   Starting cleanup "
 echo "#####################################################"
@@ -39,4 +39,4 @@ echo "#####################################################"
 
 puppet agent --enable
 puppet agent -vt
-puppet agent --disable
+puppet agent --disable`
