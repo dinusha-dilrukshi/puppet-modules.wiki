@@ -46,3 +46,35 @@ puppet agent --enable
 puppet agent -vt
 puppet agent --disable
 ```
+
+Puppet configurations
+
+1. copy wso2esb-4.9.0.zip to modules/wso2esb/files/ directory.
+
+2. copy mysql driver to modules/wso2esb/files/repository/components/lib directory.
+
+3. /etc/hosts file get replaced with modules/wso2base/manifest/system.pp class. Need to be commented out to avoid replacing existing values in /etc/hosts file. Update it manually with puppet master/agent entries. 
+```
+  # if $vm_type != 'docker' {
+  #   file { "/etc/hosts":
+  #     ensure               => present,
+  #     owner                => $wso2_user,
+  #     group                => $wso2_group,
+  #     mode                 => '0755',
+  #     content              => template("${hosts_template}"),
+  #   }
+  # }
+```
+4. If the java is already installed in machine, we could skip configuring java through puppet. Commentout following in modules/wso2base/manifest/init.pp
+```
+#  ->
+#  class { '::wso2base::java':
+#    java_install_dir  => $java_install_dir,
+#    java_source_file  => $java_source_file,
+#    wso2_user         => $wso2_user,
+#    java_home         => $java_home
+#  }
+
+  contain wso2base::system
+#  contain wso2base::java
+```
