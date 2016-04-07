@@ -4,22 +4,25 @@ eg: ./setup.sh deploymentworker1.conf
 
 [1] deploymentworker1.conf
 
+```
 product_name=wso2esb
 product_version=4.9.0
 product_profile=worker
 product_offset=1
 vm_type=openstack
+```
 
 
 [2] setup.sh
 
 
-`#!/bin/bash`
+```
+#!/bin/bash
 echo "#####################################################"
 echo "                   Starting cleanup "
 echo "#####################################################"
 ps aux | grep -i wso2 | awk {'print $2'} | xargs kill -9
-`#rm -rf /mnt/*`
+#rm -rf /mnt/*
 sed -i '/environment/d' /etc/puppet/puppet.conf
 echo "#####################################################"
 echo "               Setting up environment "
@@ -42,3 +45,4 @@ echo "#####################################################"
 puppet agent --enable
 puppet agent -vt
 puppet agent --disable
+```
